@@ -1,30 +1,50 @@
+<img align="right" width="180" src="assets/portrait.webp" alt="Harshan Balakrishnan">
+
 # Harshan Balakrishnan
 
 **Data Science · Artificial Intelligence · Applied Research**
 
-I am studying how data can help us understand problems, test assumptions and make better decisions. My background in software engineering gives me a practical foundation for building and evaluating analytical systems.
+Based in Sri Lanka, I am building a foundation in statistics, machine learning and data analysis after studying software engineering and computing at ICBT.
+
+I am especially interested in how evidence can improve decisions in small businesses and how intelligent systems can serve multilingual communities.
+
+[Portfolio source](https://github.com/Harshan-Balakrishnan/Personal_Portfolio) · [LinkedIn](https://www.linkedin.com/in/harshan-balakrishnan-770310369/) · [All repositories](https://github.com/Harshan-Balakrishnan?tab=repositories)
+
+---
 
 ## Selected work
 
-| Project | What I am exploring |
+### [Retail sales analysis](https://github.com/Harshan-Balakrishnan/Sales-Data-Analysis-project-using-Python)
+
+*Question:* Where does retail performance differ by region and category?
+
+Exploratory analysis of a sample Superstore dataset using Python, Pandas, Jupyter and visualisation. The focus is data cleaning, aggregation and communicating findings.
+
+### [Lanka Lottery Voice](https://github.com/Harshan-Balakrishnan/lanka-lottery-voice)
+
+*Question:* How can information be made easier to access across Tamil, Sinhala and English?
+
+A photo-first, voice-friendly prototype. It is not a verified prize engine or official results service.
+
+### [JIC Van Manager](https://github.com/Harshan-Balakrishnan/Janushan-Ice-Cream-Van-Manager)
+
+*Question:* How can a small business collect useful operational data?
+
+A concept for multilingual product, sales, stock and expense workflows. A practical starting point for future business analytics, not a claim of completed predictive modelling.
+
+## Research notebook
+
+| Area | What I am learning |
 | --- | --- |
-| [Sales data analysis](https://github.com/Harshan-Balakrishnan/Sales-Data-Analysis-project-using-Python) | Retail performance, data cleaning and visualisation using a sample Superstore dataset. |
-| [Lanka Lottery Voice](https://github.com/Harshan-Balakrishnan/lanka-lottery-voice) | Multilingual, voice-friendly information access. Prototype; not a verified prize engine. |
-| [Janushan Ice Cream Van Manager](https://github.com/Harshan-Balakrishnan/Janushan-Ice-Cream-Van-Manager) | Operational data, stock and sales workflows. Prototype. |
+| Statistics | Exploratory analysis, uncertainty, regression and interpretation |
+| Data science | Python, R, SQL, cleaning, visualisation and reproducibility |
+| AI and ML | Model evaluation, intelligent interfaces and multilingual systems |
+| Applied research | Testable questions, documented assumptions and honest limitations |
 
-## Research interests
+My software engineering background supports this direction rather than defining my career.
 
-- Applied statistics and exploratory data analysis
-- Machine learning and model evaluation
-- Multilingual intelligent systems
-- Business intelligence and decision support
+I aim to document each experiment with its question, data source, method, results and limitations. No fabricated metrics or unsupported professional titles.
 
-## Learning notebook
-
-I am developing my foundations in Python, R, SQL, statistics and machine learning. Software engineering remains a supporting discipline. I aim to document the question, data, method, results and limitations of each experiment.
-
-## Connect
-
-[Portfolio source](https://github.com/Harshan-Balakrishnan/Personal_Portfolio) · [LinkedIn](https://www.linkedin.com/in/harshan-balakrishnan-770310369/) · [Repositories](https://github.com/Harshan-Balakrishnan?tab=repositories)
+---
 
 *Curiosity is the beginning. Evidence is the standard.*
