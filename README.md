@@ -8,7 +8,7 @@ Based in Sri Lanka, I am building a foundation in statistics, machine learning a
 
 I am especially interested in how evidence can improve decisions in small businesses and how intelligent systems can serve multilingual communities.
 
-[Portfolio source](https://github.com/Harshan-Balakrishnan/Personal_Portfolio) · [LinkedIn](https://www.linkedin.com/in/harshan-balakrishnan-770310369/) · [All repositories](https://github.com/Harshan-Balakrishnan?tab=repositories)
+[Portfolio](https://harshan-balakrishnan.github.io/Personal_Portfolio/) · [Source](https://github.com/Harshan-Balakrishnan/Personal_Portfolio) · [LinkedIn](https://www.linkedin.com/in/harshan-balakrishnan-770310369/) · [All repositories](https://github.com/Harshan-Balakrishnan?tab=repositories)
 
 ---
 
@@ -43,7 +43,7 @@ A concept for multilingual product, sales, stock and expense workflows. A practi
 
 My software engineering background supports this direction rather than defining my career.
 
-I aim to document each experiment with its question, data source, method, results and limitations. No fabricated metrics or unsupported professional titles.
+I aim to document each experiment with its question, data source, method, results and limitations.
 
 ---
 
